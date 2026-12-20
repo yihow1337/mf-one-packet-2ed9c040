@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Local output / scratch
+output/
+entry.out.txt
+*.tmp
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
